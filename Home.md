@@ -1,6 +1,6 @@
 # Dokumentation
 
-[TOC]
+[toc]
 
 ## **_Brainstorming_**
 ## Projektplanung
