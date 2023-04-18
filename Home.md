@@ -1,8 +1,6 @@
 [toc]
 
-# [Dokumentation](#dok)
-
-## Dokumentation
+# Dokumentation
 ## Projektplanung
 ### Soll-Zustand / Ziel
 ### 
