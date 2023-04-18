@@ -2,7 +2,7 @@
 
 # Dokumentation
 
-## **_Brainstorming_**
+## Dokumentation
 ## Projektplanung
 ### Soll-Zustand / Ziel
 ### 
