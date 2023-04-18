@@ -2,7 +2,7 @@
 
 [[_TOC_]]
 
-## [Brainstorming]
+## **_Brainstorming_**
 ## Projektplanung
 ### Soll-Zustand / Ziel
 ### 
