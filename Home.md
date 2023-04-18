@@ -1,3 +1,5 @@
+[toc]
+
 # Dokumentation
 
 ## **_Brainstorming_**
