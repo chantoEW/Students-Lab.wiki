@@ -21,7 +21,7 @@ Die programmierte Logik im Mini-Controller errechnet dann, ob eine Warnung an di
 
 ### Zeitplanung
 - Gantt-Diagramm -
-[Gantt-Diagramm drinking alarm.xlsx](https://studmailwhsde-my.sharepoint.com/:x:/r/personal/chantal_ewig_studmail_w-hs_de/_layouts/15/Doc.aspx?sourcedoc=%7B1F5FD619-4469-422E-9012-65D2F999DF8A%7D&file=Gantt-Diagramm.drinking.alarm%202.xlsx&action=default&mobileredirect=true&login_hint=chantal.ewig%40studmail.w-hs.de&ct=1683010381859&wdOrigin=OFFICECOM-WEB.MAIN.UPLOAD&cid=6f83d93f-cb70-4bdd-b613-304c058b6137&wdPreviousSessionSrc=HarmonyWeb&wdPreviousSession=8e65a4bf-0f0d-4ec7-a060-4b7afcda1ce8)
+[Gantt-Diagramm drinking alarm.xlsx](https://w-hs.sciebo.de/apps/files/?dir=/StudentsLab&fileid=290714816)
 
 ### Ausbaustufen
 - Variante für ältere Leute
