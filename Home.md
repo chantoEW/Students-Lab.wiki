@@ -11,6 +11,8 @@ Aus technischer Sicht, soll der Mikrocontroller mit einer Internetverbindung aus
 Dadurch kann der Gewichtsverlust vom Behältnis ins Verhältnis zu einem festgelegten Zeitraum gesetzt werden.  
 Die programmierte Logik im Mini-Controller errechnet dann, ob eine Warnung an die Person erfolgen muss und lässt in diesem Fall den LED-Ring leuchte.
 
+Konzeptzeichnung: ![](https://w-hs.sciebo.de/apps/files/?dir=/StudentsLab&fileid=290714816#/files_mediaviewer/Konzept.png)
+
 ### Ressourcen
 **Hardware:**  
 - Waage
