@@ -1,4 +1,3 @@
-# Projektplanung
 ## Soll-Zustand / Ziel
 Ziel ist es einen Untersetzer zu erstellen, der den Flüssigkeitsverlust in einem beliebigen Behältnis messen kann.  
 Je nach gemessenem Gewichtsverlust im Behältnis, soll festgestellt werden, ob die Person über einen bestimmten Zeitraum genug getrunken hat.  
