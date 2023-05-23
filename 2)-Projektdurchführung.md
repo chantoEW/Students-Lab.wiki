@@ -10,3 +10,8 @@ Anschließend konnten wir die die beiden Module auf einem Steckbrett platzieren,
   
   
 ![240172899-92ea3540-7146-4cce-8099-84112cb6c694](https://github.com/chantoEW/Students-Lab/assets/114980414/580c27b6-55b8-4ab0-a9f0-40e52ba64904)
+
+## Ansteuerung der Hardware
+Nach der erfolgreichen Verkabelung des ESP32-Moduls mit dem LED-Band, konnten wir das LED-Band mit der Arduino IDE ansteuern:
+
+Nun können wir unseren Code noch entsprechend modifizieren, sodass wir nur eine bestimmte Anzahl von LEDs ansprechen und die Helligkeit sowie die Farbe definieren. 
